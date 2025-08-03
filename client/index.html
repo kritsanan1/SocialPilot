@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="description" content="SocialFlow - Advanced bilingual social media management platform with AI-powered content creation, smart scheduling, and comprehensive analytics for all major social platforms." />
+    <meta name="keywords" content="social media management, content scheduling, social media analytics, AI content creation, multi-platform posting, social media automation" />
+    
+    <!-- Open Graph tags -->
+    <meta property="og:title" content="SocialFlow - Advanced Social Media Management Platform" />
+    <meta property="og:description" content="Manage your social media presence across all platforms with AI-powered content creation and smart scheduling." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://socialflow.app" />
+    <meta property="og:image" content="/og-image.jpg" />
+    
+    <!-- Twitter Card tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SocialFlow - Advanced Social Media Management" />
+    <meta name="twitter:description" content="AI-powered social media management with smart scheduling and analytics." />
+    <meta name="twitter:image" content="/twitter-image.jpg" />
+    
+    <!-- Theme and PWA -->
+    <meta name="theme-color" content="#3B82F6" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="SocialFlow" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <title>SocialFlow - Advanced Social Media Management Platform</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('SW registered: ', registration);
+            })
+            .catch((registrationError) => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+    <!-- Replit dev banner -->
+    <script type="text/javascript" src="https://replit.com/public/js/replit-dev-banner.js"></script>
+  </body>
+</html>
